@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/prjkt-scalar/manifest"><img src="https://raw.githubusercontent.com/prjkt-scalar/manifest/17/assets/scalar.png" alt="Project Scalar" width="100%"></a>
+<a href="https://github.com/prjkt-scalar/manifest"><img src="https://raw.githubusercontent.com/prjkt-scalar/manifest/17/assets/scalar.jpg" alt="Project Scalar" width="100%"></a>
 
 [![Android](https://raw.githubusercontent.com/prjkt-scalar/.github/main/profile/badges/android.svg)](https://github.com/prjkt-scalar/manifest/tree/17)
 [![LineageOS](https://raw.githubusercontent.com/prjkt-scalar/.github/main/profile/badges/lineageos.svg)](https://github.com/LineageOS)
@@ -12,12 +12,15 @@
 Project Scalar
 --------------
 
-Custom ROM based on LineageOS, built without Google apps.
+Custom ROM based on LineageOS, built without Google apps. The current version is Lawrence,
+based on Android 17.
 
 Features
 --------
 
 - Magnitude, our settings for the clock, look, screen, sound and privacy
+- Quick settings in our own style, with the music player in either side of the split shade
+- App drawer with category tabs
 - Dot matrix lock screen clock that moves with music and charging
 - Music cover on the lock screen
 - Access map of the apps that used your location, camera or microphone
@@ -27,13 +30,6 @@ Features
 - Face unlock
 - Freeform sidebar
 - Clipboard auto clear
-
-Branches
---------
-
-| Branch | Android | Codename | Status |
-|---|---|---|---|
-| [`17`](https://github.com/prjkt-scalar/manifest/tree/17) | 17 | Lawrence | Active |
 
 Build
 -----
